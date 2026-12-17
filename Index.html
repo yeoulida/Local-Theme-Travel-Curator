@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지역테마여행 큐레이터</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="./js/jquery-4.0.0.min.js" defer></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="./js/script.js" defer></script>
+
+</head>
+<body>
+    <header class="header">
+            <a href="#home" class="logo">
+                체화
+            </a>
+            <nav>
+                <a href="#date">데이트 코스</a>
+                <a href="#moneyCourse">예산별 코스</a>
+                <a href="#activity">액티비티</a>
+                <a href="#food">먹거리</a>
+                <a href="#moneyCourse">지도</a>
+                <a href="#myCourse">나의 코스</a>
+                <a href="#community">커뮤니티</a>
+            </nav>
+    </header>
+    <main class="main">        
+        <section class="box" id="home">
+            <div class="Text">
+                <span>Yeosu · ACTIVITY & FOOD</span>
+                <h2>여친에게 사랑받는 남친분들은<br> 다 요즘 이거 합니다</h2>
+                <br>
+                <p> 데이트 코스 고민 끝. 여수 액티비티와 맛집을 <br>한 번에 큐레이션해 드려요.</p>
+                <div class="btns">
+                    <a href="#" class="btn">나만의 데이트 코스 만들기</a>
+                    <a href="#cose" class="btn2">추천코스 보기</a>
+                </div>
+            </div>
+            <div class="imge">
+                <img src="./imges/여수 돌산대교.jpg" alt="여수 돌산대교 야경">
+                <div class="imge-text">
+                    <span>Yeosu</span>
+                    <h2>돌산대교 야경</h2>
+                </div>
+            </div>
+        </section>
+        <!-- 카드섹션 -->
+        <section class="card-section">
+            <div class="section-title" id="cose">
+                <h2>이번주 추천 코스</h2>
+            </div>
+            <!-- 카드 생성 -->
+            <div class="card-list">
+                <!-- 1번째 카드 -->
+                <article class="card">
+                    <div class="card-img">
+                        <ul class="card-img-list">
+                            <li><img src="./imges/여수 케이블카.jpg" alt="케이블카"></li>
+                            <li><img src="./imges/여수 게장백반.jpg" alt="게장백반"></li>
+                            <li><img src="./imges/여수 오동도.jpg" alt="오동도"></li>
+                            <li><img src="./imges/여수 낭만포차 야경.jpg" alt="낭만포차"></li>
+                        </ul>
+                    </div>
+                    <div class="card-text">
+                        <span>당일 · 액티브</span>
+                        <h2>하늘·바다·포차 풀코스</h2>
+                        <p>해상케이블카 → 게장백반 → 오동도 산책 → 낭만포차 야경</p>
+                        <p>예상 예산 150,000원 · 약 5시간 30분</p>
+                    </div>
+                </article>
+                <!-- 2번째 카드 -->
+                <article class="card">
+                    <div class="card-img">
+                        <ul class="card-img-list">
+                            <li><img src="./imges/여수 이순신 광장.jpg" alt="이순신 광장"></li>
+                            <li><img src="./imges/여수 서대회.jpg" alt="서대회 점심"></li>
+                            <li><img src="./imges/여수 오션뷰 카페.jpg" alt="카페"></li>
+                            <li><img src="./imges/여수 요트.jpg" alt="요트"></li>
+                        </ul>
+                    </div>
+                    <div class="card-text">
+                        <span>당일 · 감성</span>
+                        <h2>선셋 요트 데이트</h2>
+                        <p>이순신광장 → 서대회 점심 → 카페 → 요트 선셋투어</p>
+                        <p>예상 예산 100,000원 · 약 5시간 30분</p>
+                    </div>
+                </article>
+                <!-- 3번째 카드 -->
+                <article class="card">
+                    <div class="card-img">
+                        <ul class="card-img-list">
+                            <li><img src="./imges/여수 짚트랙.jpg" alt="짚트랙"></li>
+                            <li><img src="./imges/갓김치.jpg" alt="갓김치"></li>
+                            <li><img src="./imges/아르떼 뮤지엄 여수.jpg" alt="아르떼 뮤지엄"></li>
+                            <li><img src="./imges/여수 돌산대교.jpg" alt="돌산공원"></li>
+                        </ul>
+                    </div>
+                    <div class="card-text">
+                        <span>당일 · 스릴</span>
+                        <h2>심장 쫄깃 짚트랙 코스</h2>
+                        <p>짚트랙 → 갓김치 한정식 → 아르떼뮤지엄 → 돌산공원 야경</p>
+                        <p>예상 예산 200,000원 · 약 6시간</p>
+                    </div>
+                </article>
+            </div>
+            <!-- 2-1 카드 생성 -->
+            <div class="card2">
+                <section class="card-section_2" id="activity">
+                    <div class="section-title_2">
+                        <span>액티비티 TOP</span>
+                        <a href="#">전체보기 →</a>
+                    </div>
+                    <div class="card-list_2">
+                        <!-- 카드 1 -->
+                        <article class="card_1">
+                        <img src="./imges/여수 케이블카.jpg" alt="여수 케이블카">
+                        <div class="card-text_2">
+                            <h2>해상케이블카</h2>
+                            <p>해상 액티비티</p>
+                        </div>
+                        </article>
+                        <!-- 카드 2 -->
+                        <article class="card_1">
+                        <img src="./imges/여수 짚트랙.jpg" alt="짚트랙">
+                        <div class="card-text_2">
+                            <h2>짚트랙</h2>
+                            <p>체험·놀이</p>
+                        </div>
+                        </article>
+                        <!-- 카드 3 -->
+                        <article class="card_1">
+                        <img src="./imges/여수 요트.jpg" alt="요트">
+                        <div class="card-text_2">
+                            <h2>요트 투어</h2>
+                            <p>야경·감성</p>
+                        </div>
+                        </article> 
+                    </div>
+                </section>
+                <!-- 카드 2-2 -->
+                <section class="card-section_3" id="food">
+                    <div class="section-title_3">
+                        <span>먹거리 TOP</span>
+                        <a href="#">전체보기 →</a>
+                    </div>
+                    <div class="card-list_2">
+                        <!-- 카드 1 -->
+                        <article class="card_1">
+                        <img src="./imges/여수 게장백반.jpg" alt="게장백반">
+                        <div class="card-text_2">
+                            <h2>게장백반</h2>
+                            <p>대표 맛집</p>
+                        </div>
+                        </article>
+                        <!-- 카드 2 -->
+                        <article class="card_1">
+                        <img src="./imges/여수 서대회.jpg" alt="서대회">
+                        <div class="card-text_2">
+                            <h2>서대회</h2>
+                            <p>해산물·로컬</p>
+                        </div>
+                        </article>
+                        <!-- 카드 3 -->
+                        <article class="card_1">
+                        <img src="./imges/여수 오션뷰 카페.jpg" alt="카페">
+                        <div class="card-text_2">
+                            <h2>오션뷰 카페</h2>
+                            <p>카페·디저트</p>
+                        </div>
+                        </article> 
+                    </div>
+                </section>
+            </div>
+        </section>
+        <section class="budget-section" id="moneyCourse">
+            <div class="budget">
+                <h2>예산별 코스</h2>
+            <p>지갑 사정에 맞춰 고르세요. 둘이 합친 예상 비용기준 입니다.</p>
+            </div>
+            <div class="budget-list">
+                <!-- 카드1 -->
+                <article class="budget-card" data-budget="5">
+                    <div class="budget-text">
+                        <h2>5만원</h2>
+                        <p>가성비 산책 + 로컬</p>
+                    </div>
+                </article>
+                <!-- 카드2 -->
+                <article class="budget-card" data-budget="10">
+                    <div class="budget-text">
+                        <h2>10만원</h2>
+                        <p>액티비티 1개 + 맛집 + 카페</p>
+                    </div>
+                </article>
+                <!-- 카드3 -->
+                <article class="budget-card" data-budget="20">
+                    <div class="budget-text">
+                        <h2>20만원 ~</h2>
+                        <p>요트 · 오션뷰 디너 풀코스</p>
+                    </div>
+                </article>
+            </div>
+            <!-- 카드를 눌렀을 때 나오는 코스 및 지도 -->
+            <div class="budget-result">
+                <div class="budget-course" data-budget="5">
+                    <div class="course-map"></div>
+                    <div class="budget-course-text">
+                        <span>5만원 코스</span>
+                        <h3>바다 산책 가성비 데이트</h3>
+                        <p>오동도 산책 → 이순신광장 → 게장백반 → 돌산공원 야경</p>
+                        <p>예상 예산 50,000원 · 약 6시간</p>
+                    </div>
+                </div>
+                <!-- 10만원 -->
+                <div class="budget-course" data-budget="10">
+                    <div class="course-map"></div>
+                    <div class="budget-course-text">
+                        <span>10만원 코스</span>
+                        <h3>하늘·바다·포차 풀코스</h3>
+                        <p>해상케이블카 → 게장백반 → 오동도 산책 → 낭만포차</p>
+                        <p>예상 예산 110,000원 · 약 5시간</p>
+                    </div>
+                </div>
+                <!-- 20만원 -->
+                <div class="budget-course" data-budget="20">
+                    <div class="course-map"></div>
+                    <div class="budget-course-text">
+                    <span>20만원 코스</span>
+                        <h3>선셋 요트 &amp; 오션뷰 디너</h3>
+                        <p>요트 선셋투어 → 여수정쿡 스테이크 디너 → 낭만포차 야경</p>
+                        <p>예상 예산 200,000원 · 약 5시간</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="rank_review" id="community">
+            <section class="rank">
+                <h2>인기 코스 랭킹</h2>
+                <ol class="ranklist">
+                    <li><h2>1</h2><span>하늘·바다·포차 풀코스</span></li>
+                    <li><h2>2</h2><span>선셋 요트 데이트</span></li>
+                    <li><h2>3</h2><span>심장 쫄깃 짚트랙 코스</span></li>
+                </ol>
+            </section>
+            <section class="review">
+                <h2>커플 후기</h2>
+                <article class="review-card">
+                    <div class="review-text">
+                        <span>[닉네임] · [이용한 코스]</span>   
+                        <p>[실제 이용 후기가 들어갈 자리]</p>
+                    </div>
+                </article>
+                <!-- 2 -->
+                <article class="review-card">
+                    <div class="review-text">
+                        <span>[닉네임] · [이용한 코스]</span>
+                        <p>[실제 이용 후기가 들어갈 자리]</p>
+                    </div>
+                </article>
+            </section>
+        </section>
+        <footer class="footer-section">
+            <div class="end">
+                <div class="end-text">
+                    <h2>체화</h2>
+                    <p>여수 액티브 & 먹거리 데이트 코스 큐레이터</p>
+                </div>
+                <nav>
+                    <a href="#">소개</a> 
+                    <a href="#">문의</a>
+                </nav>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>

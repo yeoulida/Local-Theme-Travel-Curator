@@ -1,0 +1,555 @@
+*{margin: 0;padding: 0;box-sizing: border-box;}
+
+html{scroll-behavior: smooth;}
+
+body{
+    font-family: Arial, "Noto Sans KR",sans-serif;
+    color: #eee;
+    background-color: #f7f2eb;
+    line-height: 1.6;   
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ol{
+    list-style: none;
+}
+button{font: inherit;cursor: pointer;}
+
+img{
+    display: block;width: 100%;
+}
+.header{
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 5%;
+    background-color: #0f1b2d;
+
+    border-bottom: 1px solid #444;
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+/* 메인 */
+main{
+    width: 100%;
+    margin: 0px;
+}
+.box{
+    background-color: #0f1b2d;
+    width: 100%;
+    padding:60px 100px ;
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+.Text{
+    flex:1;
+}   
+.Text>span{
+    font-weight: bold;
+    display: block;
+    margin-bottom: 16px;
+}
+.Text>h2{
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+.Text>p{
+    line-height: 30px;
+    font-size: 18px;
+    margin-bottom: 32px;}
+.btn{
+    display: inline-block;
+    padding: 15px 30px;              
+    background-color: rgb(244, 130, 96);
+    border-radius: 50px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+.btn2{
+    display: inline-block;              
+    padding: 15px 25px;
+    border-radius: 50px;
+    background-color: transparent;     
+    border: solid 1px #eee;
+    font-weight: bold;
+}
+.btn2:hover{
+    background-color: darkcyan;
+}
+.imge{
+    flex:1;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.imge>img{
+    border-radius: 18px;
+}
+.imge-text{
+    position: absolute;
+    left:50px;
+    top: 20%;
+    z-index: 2;
+
+    width: 350px;
+    max-width: 70%;
+    color :rgb(255, 255, 255);
+    transform: translateY(-50%);
+}
+/* 카드 섹션 */
+.card-section{color: #333;
+   margin: 100px;
+   padding: 30px;
+}
+.section-title>h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.card-list{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.card{
+    overflow: hidden;
+    border: 1px solid #e1e4eb;
+    background-color: #fff;
+    box-shadow: 0 10px 25px rgba(30, 38, 65, 0.07);
+    border-radius: 20px;
+}
+.card-img{
+    height: 400px;
+    overflow: hidden;
+}
+.card-img-list{
+    display: flex;
+    list-style: none;
+    height: 100%;
+    width: 100%;
+    transition: transform 0.6s ease;
+}
+.card-img-list li{
+    flex: 0 0 100%;
+    height: 100%;
+}
+.card-img-list img{
+    height: 100%;
+    object-fit: cover;
+}
+.card-text{
+    padding: 30px;
+}
+.card-text>span{
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+.card-text>h2{
+     font-size: 20px;                    
+     margin-bottom: 14px;
+}
+.card-text>p{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+/* 카드섹션 2 */
+.card2{
+    margin-top: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.card-section_2{
+    flex: 1 1 520px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.section-title_2{
+    display: flex;
+    justify-content: space-between;
+}
+.section-title_2>span{
+    font-size: 30px;
+    font-weight: bold;
+}
+.section-title_2>a{
+    margin-top: 20px;
+    font-size: 16px;
+    color: #555;
+    text-align: center;
+}
+.card-list_2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:16px;
+    transition: 0.6s;
+}
+.card_1>img{
+    aspect-ratio: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    object-fit: cover;
+}
+/* 카드섹션 3 */
+.card-section_3{
+    flex: 1 1 520px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+}
+.section-title_3{
+    display: flex;
+    justify-content: space-between;
+}
+.section-title_3>span{
+    font-size: 30px;
+    font-weight: bold;
+}
+.section-title_3>a{
+    margin-top: 20px;
+    font-size: 16px;
+    color: #555;
+    text-align: center;
+}
+/* 예산 섹션 */
+.budget-section{
+    margin: 120px;
+    background-color: #0f1b2d;
+    border-radius: 18px;
+    padding:60px;
+}
+/* 예산 그리드(카드) */
+.budget-list{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.budget{
+    margin-bottom: 30px;
+}
+.budget-card{
+    border-radius: 30px;
+    background-color: rgb(93, 231, 255);
+    color: #333;
+    padding: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.budget-card.selected{
+    background-color: #ff8a50;
+    color: #333;
+}
+.budget-result{
+    margin-top: 24px;
+}
+.budget-course{
+    display: none;
+    gap: 30px;
+    align-items: center;
+    background-color: #e1e4eb;
+    color: #333;                       
+    border-radius: 30px;
+    padding: 24px;
+}
+.budget-course-text span{
+    font-weight: bold;
+    color: #ff8a50;
+}
+.budget-course-text h3{
+    font-size: 24px;
+    margin: 6px 0 10px;
+}
+.course-map{
+    width: 400px;
+    height: 260px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+.map-pin{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #ff8a50;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.leaflet-container img{
+    width: auto;
+    max-width: none;
+}
+.rank_review{
+    color: #333;
+    padding: 80px 0px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.rank{
+    margin: 0 120px;
+    flex:1;
+}
+.rank>h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.ranklist{
+    width: 100%;
+}
+.ranklist>li{
+    border-radius: 20px;
+    padding: 30px;
+    background-color: aliceblue;
+    margin-bottom: 10px;
+}
+.ranklist h2{
+    display: inline-block;
+    width: 30px;
+    color: rgb(196, 1, 1);
+}
+.review{
+    flex:1;
+    margin-right: 120px;
+}
+.review>h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.review-card{
+    padding: 40px;
+    border: solid 1px #333;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    background-color: azure ;
+}
+.footer-section{
+    background-color: #0f1b2d;
+    width: 100%;
+    padding:60px 100px ;
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    justify-content: space-between;
+}
+.end{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.end-text2{
+    display: flex;
+    justify-content: space-around;
+}
+/* =========================
+   태블릿 (1024px 이하)
+   ========================= */
+@media (max-width: 1024px){
+    .box{
+        padding: 60px 40px;
+    }
+    .card-section{
+        margin: 60px 40px;
+        padding: 0;
+    }
+    .budget-section{
+        margin: 60px 40px;
+        padding: 40px;
+    }
+    .rank{
+        margin: 0 40px;
+    }
+    .review{
+        margin-right: 40px;
+    }
+    .footer-section{
+        padding: 40px;
+    }
+}
+
+/* =========================
+   휴대폰 (768px 이하)
+   ========================= */
+@media (max-width: 768px){
+
+    /* 헤더: 로고 아래에 옆으로 밀리는 메뉴 */
+    .header{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+    .header nav{
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;          /* 옆으로 스크롤 */
+        white-space: nowrap;
+        scrollbar-width: none;     /* 스크롤바 숨기기 */
+        font-size: 15px;
+    }
+    .header nav::-webkit-scrollbar{
+        display: none;
+    }
+    .header nav a{
+        flex-shrink: 0;
+    }
+
+    /* 메인 비주얼: 글 위, 사진 아래 */
+    .box{
+        flex-direction: column;
+        align-items: stretch;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    .Text>h2{
+        font-size: 28px;
+    }
+    .Text>p{
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 24px;
+    }
+    .Text>p br{
+        display: none;             /* 좁은 화면에선 강제 줄바꿈 없애기 */
+    }
+    .btns{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .btn{
+        margin-right: 0;
+    }
+    .imge>img{
+        height: 260px;
+        object-fit: cover;
+    }
+    .imge-text{
+        left: 24px;
+    }
+
+    /* 이번 주 추천 코스: 한 줄에 카드 1개 */
+    .card-section{
+        margin: 40px 20px;
+    }
+    .section-title>h2{
+        font-size: 24px;
+    }
+    .card-list{
+        grid-template-columns: 1fr;
+    }
+    .card-img{
+        height: 260px;
+    }
+    .card-text{
+        padding: 20px;
+    }
+
+    /* 액티비티 / 먹거리 TOP */
+    .card2{
+        margin-top: 50px;
+    }
+    .card-section_2,
+    .card-section_3{
+        flex: 1 1 100%;
+    }
+    .section-title_2>span,
+    .section-title_3>span{
+        font-size: 22px;
+    }
+    .section-title_2>a,
+    .section-title_3>a{
+        margin-top: 6px;
+        font-size: 14px;
+    }
+    .card-list_2{
+        gap: 10px;
+    }
+    .card-text_2 h2{
+        font-size: 15px;
+    }
+    .card-text_2 p{
+        font-size: 13px;
+    }
+
+    /* 예산별 코스 */
+    .budget-section{
+        margin: 40px 20px;
+        padding: 30px 20px;
+    }
+    .budget-list{
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .budget-card{
+        padding: 20px 24px;
+        border-radius: 20px;
+    }
+    .budget-course{
+        flex-direction: column;    /* 지도 위, 글 아래 */
+        align-items: stretch;
+        padding: 16px;
+        gap: 16px;
+        border-radius: 20px;
+    }
+    .course-map{
+        width: 100%;
+        height: 240px;
+    }
+    .budget-course-text h3{
+        font-size: 20px;
+    }
+
+    /* 랭킹 / 후기 */
+    .rank_review{
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+    .rank,
+    .review{
+        margin: 0;
+    }
+    .rank>h2,
+    .review>h2{
+        font-size: 24px;
+    }
+    .ranklist>li{
+        padding: 20px;
+    }
+    .review-card{
+        padding: 24px;
+        border-radius: 20px;
+    }
+
+    /* 푸터 */
+    .footer-section{
+        padding: 40px 20px;
+    }
+    .end{
+        flex-direction: column;
+        gap: 16px;
+    }
+}
