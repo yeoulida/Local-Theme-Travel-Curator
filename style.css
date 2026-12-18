@@ -42,6 +42,25 @@ nav{
     display: flex;
     gap: 25px;
 }
+nav a{
+    position: relative;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover{
+    color: rgb(139, 215, 255);
+}
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    
+    width: 0;
+    height: 2px;
+    background-color: rgb(139, 215, 255);
+    transition: 0.3s;
+}
 
 /* 메인 */
 main{
