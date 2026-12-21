@@ -101,3 +101,14 @@ $(function(){
     });
   });
 });
+/* 팝업 */
+$(".top6").hide();
+$(".title_btn").click(function(){
+     $(this).next(".top6")
+        .css("display", "flex")
+        .hide()
+        .fadeIn();
+});
+$(".close").click(function(){
+    $(this).closest(".top6").fadeOut();
+});
