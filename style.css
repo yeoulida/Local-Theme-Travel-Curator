@@ -43,7 +43,7 @@ nav{
     gap: 25px;
 }
 nav a:hover{
-    color:rgb(142, 196, 244);
+    color: #ff8a50;
 }
 
 /* 메인 */
