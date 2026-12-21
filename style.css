@@ -42,14 +42,7 @@ nav{
     display: flex;
     gap: 25px;
 }
-nav a{
-    position: relative;
-    font-weight: bold;
-    transition: 0.3s;
-}
-nav a:hover{
-    color: rgb(139, 215, 255);
-}
+
 /* 메인 */
 main{
     width: 100%;
@@ -196,11 +189,58 @@ main{
     font-size: 30px;
     font-weight: bold;
 }
-.section-title_2>a{
+.section-title_2>.title_btn{
+    border: none;
     margin-top: 20px;
     font-size: 16px;
     color: #555;
-    text-align: center;
+}
+.top6{/* 팝업 내용 */
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+.top-box{
+    background-color: #f6f8ff;
+    color: #333;
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 900px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+.popup-imge{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+.popup-imge img{
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.popup-imge p{
+    margin-top: 6px;
+    font-weight: bold;
+}
+.close{
+    display: block;
+    margin: 24px auto 0;
+    padding: 12px 36px;
+    border: none;
+    border-radius: 50px;
+    background-color: #0f1b2d;
+    color: #fff;
+    font-weight: bold;
+}
+.close:hover{
+    background-color: #ff8a50;
 }
 .card-list_2{
     display: grid;
@@ -230,7 +270,8 @@ main{
     font-size: 30px;
     font-weight: bold;
 }
-.section-title_3>a{
+.section-title_3>.title_btn{
+    border: none;
     margin-top: 20px;
     font-size: 16px;
     color: #555;
@@ -486,11 +527,44 @@ main{
     .section-title_3>span{
         font-size: 22px;
     }
-    .section-title_2>a,
-    .section-title_3>a{
+    .section-title_2>.title_btn,
+    .section-title_3>.title_btn{
         margin-top: 6px;
         font-size: 14px;
     }
+    .title_btn{
+        margin-top: 6px;
+        font-size: 14px;
+    }
+
+    /* 팝업 */
+    .top6{
+        padding: 12px;              /* 화면 가장자리와 팝업 사이 여백 */
+    }
+    .top-box{
+        padding: 20px;
+        max-height: 90vh;
+        border-radius: 16px;
+    }
+    .top-box h2{
+        font-size: 20px;
+        margin-bottom: 14px;
+    }
+    .popup-imge{
+        grid-template-columns: repeat(2, 1fr);   /* 3칸 → 2칸 */
+        gap: 12px;
+    }
+    .popup-imge img{
+        height: 130px;
+    }
+    .popup-imge p{
+        font-size: 14px;
+    }
+    .close{
+        width: 100%;                /* 엄지로 누르기 쉽게 넓게 */
+        padding: 14px;
+    }
+    /* 카드 */
     .card-list_2{
         gap: 10px;
     }
