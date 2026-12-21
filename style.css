@@ -42,7 +42,7 @@ nav{
     display: flex;
     gap: 25px;
 }
-nav:hover{
+nav a:hover{
     color:rgb(142, 196, 244);
 }
 
